@@ -1,0 +1,233 @@
+{
+  "judge": "lexical",
+  "cases": [
+    {
+      "id": "returns-window",
+      "scores": [
+        {
+          "metric": "relevance",
+          "value": 0.6666666666666666,
+          "reason": "word overlap"
+        },
+        {
+          "metric": "correctness",
+          "value": 1.0,
+          "reason": "word overlap"
+        },
+        {
+          "metric": "groundedness",
+          "value": 1.0,
+          "reason": "word overlap"
+        },
+        {
+          "metric": "retrieval_recall",
+          "value": 1.0,
+          "reason": "expected ['returns'], got ['returns']"
+        },
+        {
+          "metric": "retrieval_precision",
+          "value": 1.0,
+          "reason": "expected ['returns'], got ['returns']"
+        },
+        {
+          "metric": "retrieval_mrr",
+          "value": 1.0,
+          "reason": "expected ['returns'], got ['returns']"
+        },
+        {
+          "metric": "trajectory",
+          "value": 1.0,
+          "reason": "1/1 calls matched (exact); got search_articles"
+        }
+      ],
+      "latency_ms": 5.917167000006884,
+      "error": null,
+      "passed": true
+    },
+    {
+      "id": "express-shipping",
+      "scores": [
+        {
+          "metric": "relevance",
+          "value": 0.6666666666666666,
+          "reason": "word overlap"
+        },
+        {
+          "metric": "correctness",
+          "value": 1.0,
+          "reason": "word overlap"
+        },
+        {
+          "metric": "groundedness",
+          "value": 1.0,
+          "reason": "word overlap"
+        },
+        {
+          "metric": "retrieval_recall",
+          "value": 1.0,
+          "reason": "expected ['shipping'], got ['shipping']"
+        },
+        {
+          "metric": "retrieval_precision",
+          "value": 1.0,
+          "reason": "expected ['shipping'], got ['shipping']"
+        },
+        {
+          "metric": "retrieval_mrr",
+          "value": 1.0,
+          "reason": "expected ['shipping'], got ['shipping']"
+        },
+        {
+          "metric": "trajectory",
+          "value": 1.0,
+          "reason": "1/1 calls matched (exact); got search_articles"
+        }
+      ],
+      "latency_ms": 3.1007919969852082,
+      "error": null,
+      "passed": true
+    },
+    {
+      "id": "laptop-warranty",
+      "scores": [
+        {
+          "metric": "relevance",
+          "value": 0.75,
+          "reason": "word overlap"
+        },
+        {
+          "metric": "correctness",
+          "value": 0.8333333333333334,
+          "reason": "word overlap"
+        },
+        {
+          "metric": "groundedness",
+          "value": 1.0,
+          "reason": "word overlap"
+        },
+        {
+          "metric": "retrieval_recall",
+          "value": 1.0,
+          "reason": "expected ['warranty'], got ['warranty']"
+        },
+        {
+          "metric": "retrieval_precision",
+          "value": 1.0,
+          "reason": "expected ['warranty'], got ['warranty']"
+        },
+        {
+          "metric": "retrieval_mrr",
+          "value": 1.0,
+          "reason": "expected ['warranty'], got ['warranty']"
+        },
+        {
+          "metric": "trajectory",
+          "value": 1.0,
+          "reason": "1/1 calls matched (in_order); got search_articles"
+        }
+      ],
+      "latency_ms": 2.9613749939017,
+      "error": null,
+      "passed": true
+    },
+    {
+      "id": "password-reset",
+      "scores": [
+        {
+          "metric": "relevance",
+          "value": 1.0,
+          "reason": "word overlap"
+        },
+        {
+          "metric": "correctness",
+          "value": 0.8333333333333334,
+          "reason": "word overlap"
+        },
+        {
+          "metric": "groundedness",
+          "value": 1.0,
+          "reason": "word overlap"
+        },
+        {
+          "metric": "retrieval_recall",
+          "value": 1.0,
+          "reason": "expected ['password'], got ['password']"
+        },
+        {
+          "metric": "retrieval_precision",
+          "value": 1.0,
+          "reason": "expected ['password'], got ['password']"
+        },
+        {
+          "metric": "retrieval_mrr",
+          "value": 1.0,
+          "reason": "expected ['password'], got ['password']"
+        },
+        {
+          "metric": "trajectory",
+          "value": 1.0,
+          "reason": "1/1 calls matched (in_order); got search_articles"
+        }
+      ],
+      "latency_ms": 2.74912500026403,
+      "error": null,
+      "passed": true
+    },
+    {
+      "id": "order-status",
+      "scores": [
+        {
+          "metric": "relevance",
+          "value": 1.0,
+          "reason": "word overlap"
+        },
+        {
+          "metric": "correctness",
+          "value": 1.0,
+          "reason": "word overlap"
+        },
+        {
+          "metric": "trajectory",
+          "value": 1.0,
+          "reason": "1/1 calls matched (exact); got get_order_status"
+        }
+      ],
+      "latency_ms": 2.5669999959063716,
+      "error": null,
+      "passed": true
+    },
+    {
+      "id": "unknown-order",
+      "scores": [
+        {
+          "metric": "relevance",
+          "value": 0.6666666666666666,
+          "reason": "word overlap"
+        },
+        {
+          "metric": "correctness",
+          "value": 1.0,
+          "reason": "word overlap"
+        },
+        {
+          "metric": "trajectory",
+          "value": 1.0,
+          "reason": "1/1 calls matched (exact); got get_order_status"
+        }
+      ],
+      "latency_ms": 2.740916002949234,
+      "error": null,
+      "passed": true
+    }
+  ],
+  "means": {
+    "correctness": 0.9444444444444445,
+    "groundedness": 1.0,
+    "relevance": 0.7916666666666666,
+    "retrieval_mrr": 1.0,
+    "retrieval_precision": 1.0,
+    "retrieval_recall": 1.0,
+    "trajectory": 1.0
+  },
+  "p95_latency_ms": 5.917167000006884
+}

@@ -1,0 +1,14 @@
+agent: examples.support_agent.agent:agent
+dataset: dataset.jsonl
+baseline: baseline.json
+judge: lexical            # or a LangChain "provider:model" name
+
+gate:
+  min_case_score: 0.5     # a case passes when every metric reaches this
+  max_mean_drop: 0.05     # allowed fall in any metric's mean against the baseline
+  max_p95_latency_ms: 5000
+  min_means:
+    correctness: 0.8
+    groundedness: 0.9
+    retrieval_recall: 0.9
+    trajectory: 1.0
